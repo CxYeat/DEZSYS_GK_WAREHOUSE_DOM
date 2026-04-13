@@ -1,0 +1,17 @@
+server:
+  port: 8080
+spring:
+  application:
+    name: warehouse-dom
+  data:
+    mongodb:
+      host: localhost
+      port: 27017
+      database: warehouse
+      username: admin
+      password: admin
+      authentication-database: admin # legt Root-User in der admin-DB an
+      auto-index-c  reation: true # Erstellt @Indexed Definitionen automatisch beim Start
+logging:
+  level:
+    org.springframework.data.mongodb.core.MongoTemplate: DEBUG
